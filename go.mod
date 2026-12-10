@@ -25,7 +25,7 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/fmt v1.0.3 // indirect
-	webtyp.com/keyring v0.2.9 // indirect
+	webtyp.com/keyring v0.2.11 // indirect
 	webtyp.com/sqlt v0.0.21 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
