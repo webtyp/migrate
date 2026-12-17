@@ -1,5 +1,3 @@
-//go:build !wasm
-
 // Package migrate runs database migrations: the steps passed to it, in order.
 // It is the whole body of an app's generated migrate/main.go.
 package migrate
@@ -57,7 +55,7 @@ func Run(conn ddl.Execer, compiler ddl.Compiler, log func(...any), steps ...ddl.
 // leftover column that schema.Removed moves to another column, and returns the columns the
 // database keeps although no model has them (they hold data). It never drops a column.
 //
-// Example (migrate/main.go): left, err := migrate.App(services.Server.Database, log.Println, services.Schema)
+// Example (migrate/main.go): left, err := migrate.App(appbackend.Server.Database, log.Println, appbackend.Schema)
 func App(open func(dsn string) (storage.Conn, error), log func(...any), schema ddl.Schema) ([]ddl.Leftover, error) {
 	tables, err := ddl.Capture(schema.Steps)
 	if err != nil {
@@ -90,7 +88,7 @@ func App(open func(dsn string) (storage.Conn, error), log func(...any), schema d
 // "table.column". When schema.Removed moves that column to another one, it copies it first.
 // Only for a decision a person made (webtyp dev's «yes»).
 //
-// Example (migrate/main.go): err := migrate.Drop(services.Server.Database, services.Schema, "holiday.label")
+// Example (migrate/main.go): err := migrate.Drop(appbackend.Server.Database, appbackend.Schema, "holiday.label")
 func Drop(open func(dsn string) (storage.Conn, error), schema ddl.Schema, target string) error {
 	table, column, ok := strings.Cut(target, columnSeparator)
 	if !ok || table == "" || column == "" {
