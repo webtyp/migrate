@@ -3,11 +3,11 @@ module webtyp.com/migrate
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.62
-	webtyp.com/env v0.1.5
-	webtyp.com/model v0.2.34
-	webtyp.com/sqlite v0.3.46
-	webtyp.com/storage v0.2.9
+	webtyp.com/ddl v0.0.67
+	webtyp.com/env v0.1.7
+	webtyp.com/model v0.2.36
+	webtyp.com/sqlite v0.3.54
+	webtyp.com/storage v0.2.15
 )
 
 require (
@@ -21,11 +21,8 @@ require (
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.11.0 // indirect
 	modernc.org/sqlite v1.54.0 // indirect
-	webtyp.com/await v0.1.2 // indirect
-	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/fmt v1.0.3 // indirect
-	webtyp.com/keyring v0.2.11 // indirect
-	webtyp.com/sqlt v0.0.21 // indirect
-	webtyp.com/webauthn v0.1.16 // indirect
+	webtyp.com/keyring v0.2.12 // indirect
+	webtyp.com/sqlt v0.0.34 // indirect
 )
