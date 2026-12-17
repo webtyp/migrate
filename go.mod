@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.68
 	webtyp.com/env v0.1.7
 	webtyp.com/model v0.2.36
-	webtyp.com/sqlite v0.3.54
+	webtyp.com/sqlite v0.3.55
 	webtyp.com/storage v0.2.16
 )
 
