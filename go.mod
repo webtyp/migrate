@@ -3,11 +3,11 @@ module webtyp.com/migrate
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.67
+	webtyp.com/ddl v0.0.68
 	webtyp.com/env v0.1.7
 	webtyp.com/model v0.2.36
 	webtyp.com/sqlite v0.3.54
-	webtyp.com/storage v0.2.15
+	webtyp.com/storage v0.2.16
 )
 
 require (
@@ -24,5 +24,5 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/fmt v1.0.3 // indirect
 	webtyp.com/keyring v0.2.12 // indirect
-	webtyp.com/sqlt v0.0.34 // indirect
+	webtyp.com/sqlt v0.0.35 // indirect
 )
