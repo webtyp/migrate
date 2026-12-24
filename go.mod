@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/ddl v0.0.69
-	webtyp.com/env v0.1.12
+	webtyp.com/env v0.1.13
 	webtyp.com/model v0.2.38
 	webtyp.com/sqlite v0.3.56
 	webtyp.com/storage v0.2.17
