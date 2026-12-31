@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/ddl v0.0.70
-	webtyp.com/env v0.1.14
+	webtyp.com/env v0.1.15
 	webtyp.com/model v0.3.0
 	webtyp.com/sqlite v0.3.57
 	webtyp.com/storage v0.2.18
@@ -22,7 +22,7 @@ require (
 	modernc.org/memory v1.11.0 // indirect
 	modernc.org/sqlite v1.54.0 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/fmt v1.0.3 // indirect
-	webtyp.com/keyring v0.2.19 // indirect
+	webtyp.com/fmt v1.0.6 // indirect
+	webtyp.com/keyring v0.2.20 // indirect
 	webtyp.com/sqlt v0.0.37 // indirect
 )
