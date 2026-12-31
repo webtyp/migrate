@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.72
 	webtyp.com/env v0.1.17
 	webtyp.com/model v0.3.3
-	webtyp.com/sqlite v0.3.59
+	webtyp.com/sqlite v0.3.60
 	webtyp.com/storage v0.3.2
 )
 
@@ -28,6 +28,6 @@ require (
 	webtyp.com/js v0.1.16 // indirect
 	webtyp.com/keyring v0.2.22 // indirect
 	webtyp.com/lang v0.1.32 // indirect
-	webtyp.com/sqlt v0.1.2 // indirect
+	webtyp.com/sqlt v0.1.3 // indirect
 	webtyp.com/time v0.7.3 // indirect
 )
